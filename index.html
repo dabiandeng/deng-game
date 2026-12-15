@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>便便邓 · 去不去小卖部？</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<canvas id="sky"></canvas>
+<header><nav>
+  <strong><i data-icon="crown"></i>便便邓</strong><span class="subtitle">去不去小卖部？</span>
+  <time>00:00</time>
+  <button id="audio" aria-label="开启音乐"></button>
+  <button id="reset" aria-label="重新开始" title="重新开始"><i data-icon="reset"></i></button>
+</nav></header>
+<main>
+  <section>
+    <div class="phase"><span id="phase"></span></div>
+    <h1></h1>
+    <div id="story"></div>
+    <div id="orbit">
+      <canvas id="aura" width="900" height="560" aria-hidden="true"></canvas>
+      <div class="dial"></div><div class="compass"></div>
+      <button id="photo" aria-label="捏一下便便邓"><img draggable="false" alt="便便邓"></button>
+      <div id="quote"></div>
+    </div>
+    <div class="meter">
+      <div class="line"><b>惰性值</b><span id="hp"></span></div>
+      <div class="bar"><div id="fill"></div></div>
+      <button id="tap"><i data-icon="hand"></i>捏捏便</button>
+      <div id="hint">点击照片或按钮 · 每 1 点捏力抵消 1 点惰性</div>
+    </div>
+  </section>
+  <aside>
+    <div class="stats">
+      <div><label><i data-icon="gem"></i>捏力</label><strong id="coins">0</strong></div>
+      <div><label>每次点击</label><b id="power"></b></div>
+      <div><label>每秒自动</label><b id="auto"></b></div>
+    </div>
+    <h2><i data-icon="up"></i>升级商店</h2>
+    <div id="shop"></div>
+    <footer id="save">进度自动保存在本机</footer>
+  </aside>
+</main>
+<dialog id="end"><div id="scene"></div><button id="next"></button></dialog>
+<script src="core.js"></script><script src="game.js"></script>
+</body></html>
